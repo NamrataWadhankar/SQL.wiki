@@ -37,3 +37,31 @@ __Operators__
 
 `SELECT title FROM films WHERE release_year > 2000;`
 
+# Simple filtering of numeric values
+
+`SELECT * FROM films WHERE budget > 10000;`
+
+`SELECT  * FROM films WHERE release_year = 2016 ;`
+
+`SELECT * FROM films WHERE language = 'French';`
+
+# WHERE AND
+
+`SELECT title FROM films WHERE release_year > 1994 AND release_year < 2000;`
+
+`SELECT title, release_year FROM films WHERE language = 'Spanish' AND release_year < 2000 ;`
+
+`SELECT * FROM films WHERE language = 'Spanish' AND release_year > 2000 ;`
+
+`SELECT * FROM films WHERE language = 'Spanish' AND release_year > 2000 AND release_year < 2010;`
+
+# WHERE AND OR
+
+`SELECT title FROM films WHERE release_year = 1994 OR release_year = 2000;`
+
+`SELECT title FROM films WHERE (release_year = 1994 OR release_year = 1995) AND (certification = 'PG' OR certification = 'R');`
+
+
+
+
+
