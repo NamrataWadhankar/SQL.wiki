@@ -61,6 +61,11 @@ __Operators__
 
 `SELECT title FROM films WHERE (release_year = 1994 OR release_year = 1995) AND (certification = 'PG' OR certification = 'R');`
 
+`SELECT title, release_year FROM films WHERE release_year >= 1990 OR release_year < 2000 ;`
+
+`SELECT title, release_year FROM films WHERE (release_year >= 1990 AND release_year < 2000) AND (language = 'French' OR language = 'Spanish') ;`
+
+`SELECT title, release_year FROM films WHERE (release_year >= 1990 AND release_year < 2000) AND (language = 'French' OR language = 'Spanish') AND Gross > 2000000; `
 
 
 
